@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API_PATH = '/api/ideas'
+const API_PATH = import.meta.env.PROD
+  ? 'https://suitmedia-backend.suitdev.com/api/ideas'
+  : '/api/ideas'
 const PAGE_SIZES = [10, 20, 50]
 
 function readViewState() {
