@@ -21,4 +21,4 @@ Jika target backend berubah, sesuaikan nilai `server.proxy['/api'].target` dan U
 
 ## Deployment
 
-Workflow di `.github/workflows/deploy.yml` otomatis membangun dan menerbitkan branch `main` ke GitHub Pages. URL deployment: `https://airialee.github.io/Suitmedia_Test/`.
+GitHub Pages menyajikan production build dari branch `gh-pages`. URL deployment: `https://airialee.github.io/Suitmedia_Test/`. Setelah mengubah source, build ulang dengan `GITHUB_ACTIONS=true npm run build`, lalu perbarui isi branch `gh-pages` dari folder `dist`.
