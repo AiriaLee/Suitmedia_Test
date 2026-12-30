@@ -21,4 +21,4 @@ Jika target backend berubah, sesuaikan nilai `server.proxy['/api'].target` dan U
 
 ## Deployment
 
-GitHub Pages menyajikan production build dari branch `gh-pages`. URL deployment: `https://airialee.github.io/Suitmedia_Test/`. Setelah mengubah source, build ulang dengan `GITHUB_ACTIONS=true npm run build`, lalu perbarui isi branch `gh-pages` dari folder `dist`.
+Production deployment tersedia di `https://suitmedia-test-airialee.vercel.app/`. Project terhubung secara lokal melalui Vercel CLI; setelah mengubah source, jalankan `vercel deploy --prod` untuk menerbitkan versi baru.
